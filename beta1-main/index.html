@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SinucanTOUR</title>
+
+  <!-- Optimización para móviles -->
+  <meta name="theme-color" content="#ff9800">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <!-- Preconectar a CDNs -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+  <!-- ===== Bootstrap CSS ===== -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-pO7jy6D6b3+DpJ4ZwS6JlK1pZf5lV1A50Kz3Hp2LjqXv9nZcdT3J0X4W9p3VYF2hMRvAqNfGq4oLzY1hkG5PzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- ===== Swiper CSS (Carrusel) ===== -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+  <!-- ===== AOS CSS (Animaciones al hacer scroll) ===== -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <!-- ===== Tu CSS personalizado ===== -->
+  <link rel="stylesheet" href="sinucan.css" />
+</head>
+
+<body>
+  <!-- ================= Header / Navbar ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">SinucanTOUR</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+
+            <li class="nav-item">
+              <a class="nav-link" href="#servicios">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#nosotros">Nosotros</a>
+            </li>
+
+
+            <li class="nav-item">
+              <a class="nav-link" href="#food">Food</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= Sección Inicio / Carrusel ================= -->
+  <br><br><br>
+
+
+  <!-- ======= secion servicios ======= -->
+  <section id="servicios" class="servicios-bg">
+    <div class="container">
+      <div class="faq-container servicio-detalle">
+
+        <!-- ITEM  -->
+        <div class="faq-item">
+
+          <div class="faq-question">
+            <span class="faq-icon">🗺️</span>
+
+            <div class="faq-text" style="width:100%;">
+              <h4 style="color:#ffd700; text-align:center;">
+                ¿Por qué confiar el paseo de tu perro a Sinucan?
+              </h4>
+
+              <p class="faq-preview" style="text-align:justify;">
+                Muchos dueños se preocupan porque, en otros servicios, los paseadores suelen permanecer sentados,
+                distraídos con el celular o caminando sin prestar atención real al perro. Esto no solo reduce la calidad
+                del paseo, sino que también puede poner en riesgo la seguridad de tu mascota.
+              </p>
+
+              <span class="leer-mas">Leer más</span>
+            </div>
+
+            <span class="faq-arrow">❯</span>
+          </div>
+
+          <div class="faq-answer">
+            <p style="text-align:justify;">
+              En Sinucan, este tipo de situaciones no ocurren. Nuestro servicio cuenta con un sistema de seguimiento que permite registrar el recorrido del paseo, el cual el cliente podrá visualizar mediante un enlace al finalizar el servicio.
+
+Además del recorrido, el cliente podrá conocer la hora de inicio y la hora de finalización del paseo, lo que brinda la tranquilidad de saber que el servicio se realizó durante el tiempo acordado y de manera completa.
+
+Este sistema nos permite garantizar que el paseador se mantenga en movimiento, atento y enfocado en el perro durante todo el recorrido, evitando malas prácticas como permanecer en un solo lugar o distraerse con el celular.
+
+En Sinucan creemos en la mejora constante. Por eso, nuestro servicio continuará evolucionando e incorporando nuevas tecnologías que nos permitan ofrecer mayor seguridad.
+</p>
+
+          </div>
+
+        </div>
+
+        <h3 style="color:#ffd700; text-align:center;">
+          ¿Qué incluye nuestro servicio de paseo canino?
+        </h3>
+
+        <!-- ITEM 1 -->
+        <div class="faq-item">
+
+          <div class="faq-question">
+            <span class="faq-icon">🐕</span>
+
+            <div class="faq-text" style="width:100%;">
+              <h4 style="color:#ffd700; text-align:center;">
+                Paseo activo y supervisado
+              </h4>
+
+              <p class="faq-preview" style="text-align:justify;">
+                Paseo activo y supervisado, con acceso a un enlace donde podrás ver el recorrido realizado por tu perro
+                al finalizar el servicio.
+               
+              </p>
+
+              <span class="leer-mas">Leer más</span>
+            </div>
+
+            <span class="faq-arrow">❯</span>
+          </div>
+
+          <div class="recorrido-card">
+  <div class="recorrido-img">
+    <img src="img/gps.jpg" alt="Recorrido del paseo del perro">
+  </div>
+
+  <div class="recorrido-texto">
+    <h4>Recorrido del paseo</h4>
+    <p>
+      Al finalizar el paseo recibirás un enlace donde podrás ver el recorrido
+      exacto que realizó tu perro, los puntos donde descansó y las zonas donde
+      hizo sus necesidades, con hora y ubicación.
+    </p>
+  </div>
+</div>
+
+
+        </div>
+
+        <!-- ITEM 2 -->
+        <div class="faq-item">
+
+          <div class="faq-question">
+            <span class="faq-icon">🗺️</span>
+
+            <div class="faq-text" style="width:100%;">
+              <h4 style="color:#ffd700; text-align:center;">
+                Recorrido del paseo
+              </h4>
+
+              <p class="faq-preview" style="text-align:justify;">
+                Al finalizar el servicio, el cliente podrá visualizar el recorrido
+                realizado durante el paseo.
+              </p>
+
+              <span class="leer-mas">Leer más</span>
+            </div>
+
+            <span class="faq-arrow">❯</span>
+          </div>
+
+          <div class="faq-answer">
+            <p style="text-align:justify;">
+              Este recorrido permite conocer exactamente por dónde caminó la mascota,
+              brindando transparencia, confianza y tranquilidad sobre el servicio.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- ITEM 3 -->
+        <div class="faq-item">
+
+          <div class="faq-question">
+            <span class="faq-icon">📍</span>
+
+            <div class="faq-text" style="width:100%;">
+              <h4 style="color:#ffd700; text-align:center;">
+                Registro de necesidades
+              </h4>
+
+              <p class="faq-preview" style="text-align:justify;">
+                Durante el paseo se registrará si el perro realizó sus necesidades.
+              </p>
+
+              <span class="leer-mas">Leer más</span>
+            </div>
+
+            <span class="faq-arrow">❯</span>
+          </div>
+
+          <div class="faq-answer">
+            <p style="text-align:justify;">
+              El reporte incluirá la hora aproximada y el lugar donde ocurrieron,
+              permitiendo al propietario conocer el comportamiento de su mascota
+              durante el servicio.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- ITEM 4 -->
+        <div class="faq-item">
+
+          <div class="faq-question">
+            <span class="faq-icon">📄</span>
+
+            <div class="faq-text" style="width:100%;">
+              <h4 style="color:#ffd700; text-align:center;">
+                Reporte detallado del paseo
+              </h4>
+
+              <p class="faq-preview" style="text-align:justify;">
+                Al finalizar el servicio, el cliente recibirá un resumen del paseo.
+              </p>
+
+              <span class="leer-mas">Leer más</span>
+            </div>
+
+            <span class="faq-arrow">❯</span>
+          </div>
+
+          <div class="faq-answer">
+            <p style="text-align:justify;">
+              Este reporte incluye observaciones importantes, comportamiento del perro
+              y cualquier detalle relevante que aporte confianza y tranquilidad
+              al propietario.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- ITEM 5 -->
+        <div class="faq-item">
+
+          <div class="faq-question">
+            <span class="faq-icon">🛡️</span>
+
+            <div class="faq-text" style="width:100%;">
+              <h4 style="color:#ffd700; text-align:center;">
+                Atención constante y responsable
+              </h4>
+
+              <p class="faq-preview" style="text-align:justify;">
+                Nuestra principal diferencia es la atención permanente a las mascotas.
+              </p>
+
+              <span class="leer-mas">Leer más</span>
+            </div>
+
+            <span class="faq-arrow">❯</span>
+          </div>
+
+          <div class="faq-answer">
+            <p style="text-align:justify;">
+              El paseador permanece atento en todo momento, evitando malas prácticas
+              como dejar al perro sin supervisión o permanecer inactivo,
+              priorizando siempre su bienestar y seguridad.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <h2 data-aos="fade-down">Nuestros Planes</h2>
+
+      <!-- ======= PASEOS ======= -->
+      <div class="planes-paseos">
+        <h3 data-aos="fade-right" data-aos-duration="1000">Paseos</h3>
+        <div class="planes-grid">
+          <!-- Plan Básico -->
+          <div class="plan-card" data-servicio="Plan Básico" data-aos="fade-up" data-aos-duration="800">
+            <h4>Básico 🐾</h4>
+            <p>
+              Plan económico y confiable para las salidas diarias de tu perro.
+            </p>
+            <ul>
+              <li>
+                <strong>Duraciones disponibles:</strong>
+                <ul>
+                  <li>
+                    30 min – Ideal para perros pequeños o que se cansan
+                    rápido.
+                  </li>
+                  <li>45 min – Buena opción para perros medianos.</li>
+                  <li>
+                    1 hora – Recomendado para perros grandes o con más
+                    energía.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Frecuencia:</strong>
+                <ul>
+                  <li>
+                    <b>1 paseo diario</b> – suficiente si tu perro tiene
+                    actividad moderada dentro de casa.
+                  </li>
+                  <li>
+                    <b>2 paseos diarios</b> – ideal si quieres que tu perro
+                    salga dos veces para liberar energía, reducir ansiedad y
+                    no aburrirse.
+                  </li>
+                </ul>
+              </li>
+              <li><strong>Incluye:</strong> Agua fresca.</li>
+            </ul>
+            <button class="btn-plan">Elegir Plan</button>
+          </div>
+
+          <!-- Plan Plus -->
+          <div class="plan-card" data-servicio="Plan Plus" data-aos="fade-up" data-aos-duration="1000">
+            <h4>Plus 🐾</h4>
+            <p>
+              Para perros que disfrutan premios y un poco más de atención
+              durante el paseo.
+            </p>
+            <ul>
+              <li>
+                <strong>Duraciones disponibles:</strong>
+                <ul>
+                  <li>30 min – Adecuado para perros pequeños activos.</li>
+                  <li>
+                    45 min – Perfecto para perros medianos con energía
+                    moderada.
+                  </li>
+                  <li>
+                    1 hora – Ideal para perros grandes que necesitan gastar
+                    más energía.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Frecuencia:</strong>
+                <ul>
+                  <li>
+                    <b>1 paseo diario</b> – mantiene una rutina estable y
+                    saludable.
+                  </li>
+                  <li>
+                    <b>2 paseos diarios</b> – recomendado para perros que
+                    requieren más ejercicio o pasan largas horas solos.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Incluye:</strong> Agua fresca + Gomitas saludables
+                como premio.
+              </li>
+            </ul>
+            <button class="btn-plan">Elegir Plan</button>
+          </div>
+
+          <!-- Plan Premium -->
+          <div class="plan-card" data-servicio="Plan Premium" data-aos="fade-up" data-aos-duration="1200">
+            <h4>Premium 🐾</h4>
+            <p>
+              Experiencia completa: paseo, premios y snacks para consentir a
+              tu mascota.
+            </p>
+            <ul>
+              <li>
+                <strong>Duraciones disponibles:</strong>
+                <ul>
+                  <li>
+                    30 min – Recomendado para perros pequeños que disfrutan
+                    premios.
+                  </li>
+                  <li>45 min – Excelente para perros medianos.</li>
+                  <li>
+                    1 hora – Perfecto para perros grandes y con mucha energía.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Frecuencia:</strong>
+                <ul>
+                  <li>
+                    <b>1 paseo diario</b> – buena opción para mantener
+                    actividad y entretenimiento.
+                  </li>
+                  <li>
+                    <b>2 paseos diarios</b> – ideal para perros muy activos,
+                    razas grandes o para quienes quieren que el perro salga
+                    dos veces al día.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Incluye:</strong> Agua fresca + Gomitas + Helados y
+                Croquetas (snacks especiales).
+              </li>
+              <li>
+                <em>Beneficio extra:</em> Opción de paseo individual (el perro
+                sale solo) para atención personalizada.
+              </li>
+            </ul>
+            <button class="btn-plan">Elegir Plan</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= BAÑOS ======= -->
+      <div class="planes-banos">
+        <h3 data-aos="fade-left" data-aos-duration="1000">Baños</h3>
+        <div class="planes-grid">
+          <!-- Baño Pequeño -->
+          <div class="plan-card" data-servicio="Baño Pequeño" data-aos="fade-up" data-aos-duration="800">
+            <h4>Pequeño</h4>
+            <p>
+              Baño rápido y cuidadoso ideal para perros de tamaño pequeño.
+            </p>
+            <ul>
+              <li>Baño completo con shampoo suave.</li>
+              <li>Cepillado básico.</li>
+              <li>Secado con toalla o aire tibio según preferencia.</li>
+            </ul>
+            <button class="btn-plan">Elegir Plan</button>
+          </div>
+
+          <!-- Baño Mediano -->
+          <div class="plan-card" data-servicio="Baño Mediano" data-aos="fade-up" data-aos-duration="1000">
+            <h4>Mediano</h4>
+            <p>
+              Baño más completo para perros de tamaño mediano con cuidado
+              extra en el pelaje.
+            </p>
+            <ul>
+              <li>Shampoo especializado según tipo de piel.</li>
+              <li>Cepillado y desenredado ligero.</li>
+              <li>Limpieza básica de oídos y secado.</li>
+            </ul>
+            <button class="btn-plan">Elegir Plan</button>
+          </div>
+
+          <!-- Baño Grande -->
+          <div class="plan-card" data-servicio="Baño Grande" data-aos="fade-up" data-aos-duration="1200">
+            <h4>Grande</h4>
+            <p>
+              Servicio completo para perros grandes que requieren mayor
+              cuidado y manipulación.
+            </p>
+            <ul>
+              <li>
+                Baño con shampoo especializado y acondicionador si aplica.
+              </li>
+              <li>Cepillado profundo y secado adecuado.</li>
+              <li>Opcional: corte de uñas y limpieza de oídos.</li>
+            </ul>
+            <button class="btn-plan">Elegir Plan</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ======= GUARDERÍA ======= -->
+      <div class="planes-guarderia" data-aos="fade-up" data-aos-duration="1000">
+        <h3>Guardería Canina</h3>
+        <div class="planes-grid">
+          <div class="plan-card" data-servicio="Guardería Canina">
+            <h4>Guardería</h4>
+            <p>
+              Espacio seguro y divertido donde cuidamos a tu perro con
+              actividades, paseos y supervisión durante tu ausencia.
+            </p>
+            <ul>
+              <li>Modalidades: por horas, medio día o día completo.</li>
+              <li>Paseos incluidos según la jornada de la guardería.</li>
+              <li>Juegos, socialización y supervisión constante.</li>
+              <li>
+                Alimentación según indicaciones del dueño (si corresponde).
+              </li>
+            </ul>
+            <button class="btn-plan">Elegir Plan</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Sección Food ================= -->
+  <section id="food" class="food-bg">
+    <div class="overlay"></div>
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-down">Nuestra Tienda FOOD</h2>
+      <div class="food-grid">
+        <div class="card" data-aos="fade-right">
+          <img src="img/helado.jpg" alt="Helado para perro" />
+          <h3 class="card-title">
+            Helado Canino <i class="fa-solid fa-ice-cream"></i>
+          </h3>
+          <p class="descripcion">
+            Helado natural y saludable para tu mascota.
+          </p>
+          <p class="precio" data-precio="12000">12,000 COP</p>
+          <input type="number" class="cantidad" value="1" min="1" />
+          <button class="agregar-carrito" data-servicio="Helado Canino">
+            Agregar
+          </button>
+        </div>
+
+        <div class="card" data-aos="fade-left">
+          <img src="img/helado2.jpg" alt="Galletas para perro" />
+          <h3 class="card-title">
+            Galletas Saludables <i class="fa-solid fa-cookie-bite"></i>
+          </h3>
+          <p class="descripcion">
+            Galletas nutritivas hechas con ingredientes naturales.
+          </p>
+          <p class="precio" data-precio="8000">8,000 COP</p>
+          <input type="number" class="cantidad" value="1" min="1" />
+          <button class="agregar-carrito" data-servicio="Galletas Saludables">
+            Agregar
+          </button>
+        </div>
+
+        <div class="card" data-aos="fade-right">
+          <img src="img/helado2.jpg" alt="Snacks para perro" />
+          <h3 class="card-title">
+            Snacks Caninos <i class="fa-solid fa-bone"></i>
+          </h3>
+          <p class="descripcion">
+            Snacks deliciosos y energéticos para tu perro.
+          </p>
+          <p class="precio" data-precio="10000">10,000 COP</p>
+          <input type="number" class="cantidad" value="1" min="1" />
+          <button class="agregar-carrito" data-servicio="Snacks Caninos">
+            Agregar
+          </button>
+        </div>
+      </div>
+
+      <!-- Carrito -->
+      <div id="carrito">
+        <h3>Carrito</h3>
+        <ul id="lista-carrito"></ul>
+        <p>Total: <span id="total">0</span> COP</p>
+        <button id="finalizar">Finalizar Pedido</button>
+      </div>
+    </div>
+  </section>
+  <!-- ===== Sección Nosotros ===== -->
+  <section id="nosotros">
+
+
+    <!-- FAQ -->
+    <div class="faq-section" data-aos="fade-up">
+      <h3>Historia</h3>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <i class="fas fa-question-circle"></i> Como Nacio sinucan <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          SinucanTOUR nació como una iniciativa personal con un objetivo muy
+          claro: poder costear mis estudios universitarios en Ingeniería de
+          Sistemas. Al principio lo veía simplemente como una forma de
+          obtener ingresos, pero con el tiempo descubrí en este
+          emprendimiento una verdadera pasión. El contacto diario con los
+          animales, la confianza de cada cliente y la experiencia de hacer
+          algo que aporta bienestar me llevaron a enamorarme profundamente
+          de este proyecto. Hoy, SinucanTOUR no solo es un servicio de
+          paseos, baños y cuidado canino, sino un sueño en constante
+          evolución. Mi propósito es unir mi conocimiento en ingeniería con
+          el amor por los animales, aplicando la tecnología para mejorar y
+          automatizar el servicio. Esto permitirá ofrecer una experiencia
+          más organizada, segura y cómoda tanto para los dueños como para
+          sus mascotas. Lo que comenzó como una forma de pagar mis estudios
+          se ha convertido en un camino de vida: uniendo el emprendimiento,
+          la innovación tecnológica y el cariño por los animales en un mismo
+          propósito.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <i class="fas fa-question-circle"></i> vision <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          En SinucanTOUR soñamos con consolidarnos como el servicio integral
+          de cuidado canino más confiable e innovador de Montería y la
+          región. Nuestra visión es crecer de la mano de la tecnología,
+          aplicando soluciones digitales que transformen la experiencia de
+          nuestros clientes y eleven el bienestar de sus mascotas. Apostamos
+          por una evolución constante que nos permita implementar
+          herramientas como páginas web interactivas, aplicaciones móviles,
+          sistemas de rastreo en tiempo real y plataformas de streaming para
+          que los dueños puedan seguir los paseos y actividades de sus
+          perros con total confianza. Queremos que cada cliente tenga la
+          seguridad de que su mascota no solo está en buenas manos, sino
+          también respaldada por un servicio moderno, transparente y
+          automatizado. Miramos hacia el futuro como un emprendimiento que
+          no se conforma con lo tradicional, sino que integra la ingeniería,
+          la innovación y el amor por los animales para brindar un servicio
+          único, adaptado a las necesidades de una nueva generación de
+          dueños de mascotas.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <i class="fas fa-question-circle"></i> Mision
+          <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          En SinucanTOUR trabajamos cada día con el propósito de ofrecer un
+          servicio confiable, responsable y lleno de cariño para las
+          mascotas, combinando el amor por los animales con la disciplina y
+          el conocimiento adquirido en mi formación como ingeniero en
+          sistemas. Nuestra misión es garantizar que cada perro disfrute de
+          paseos seguros, baños de calidad y un cuidado integral, mientras
+          brindamos tranquilidad y confianza a sus dueños. Creemos
+          firmemente que la tecnología y la innovación deben estar al
+          servicio de los animales y sus familias, por eso buscamos integrar
+          herramientas digitales que optimicen la comunicación, la
+          organización de los servicios y la experiencia del cliente. Todo
+          lo que hacemos está impulsado por un objetivo claro: mejorar la
+          calidad de vida de las mascotas y apoyar a sus dueños, ofreciendo
+          soluciones prácticas, modernas y accesibles.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <i class="fas fa-question-circle"></i> filosofia <span class="faq-arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          En SinucanTOUR creemos que el cuidado de las mascotas debe partir
+          siempre del respeto y el cariño. Tratamos a cada perro como un
+          individuo: escuchando sus necesidades, respetando sus ritmos y
+          priorizando su bienestar físico y emocional. Trabajamos con
+          métodos positivos (refuerzo y motivación), prácticas seguras y
+          profesionales, y mantenemos una comunicación abierta y honesta con
+          los dueños. Además, impulsamos la mejora continua: nos apoyamos en
+          la formación, la colaboración con veterinarios y la tecnología
+          para ofrecer un servicio más confiable, transparente y eficiente.
+          Nuestro objetivo es crear relaciones de confianza que beneficien
+          tanto a las mascotas como a sus familias y a la comunidad en
+          general.
+        </div>
+      </div>
+
+
+  </section>
+
+  <!-- ===== SECCIÓN MASCOTAS - UN SOLO CARRUSEL ===== -->
+
+
+
+  <!-- ================= Sección Contacto ================= -->
+  <section id="contacto" class="contacto-bg">
+    <div class="overlay"></div>
+    <div class="container">
+      <!-- Título -->
+      <h2 class="form-title" data-aos="fade-down">Contáctanos</h2>
+
+      <div class="contact-content" data-aos="fade-up">
+        <!-- Formulario -->
+        <div class="form-card">
+          <form id="contactForm" action="https://formsubmit.co/sinucan19@gmail.com" method="POST">
+            <div class="form-floating mb-3">
+              <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Nombre completo"
+                required />
+              <label for="nombre"><i class="fas fa-user"></i> Nombre completo</label>
+            </div>
+
+            <div class="form-floating mb-3">
+              <input type="email" class="form-control" id="email" name="email" placeholder="Correo electrónico"
+                required />
+              <label for="email"><i class="fas fa-envelope"></i> Correo electrónico</label>
+            </div>
+
+            <div class="form-floating mb-3">
+              <select class="form-control" id="tipoConsulta" name="tipoConsulta">
+                <option value="">Selecciona tipo de consulta</option>
+                <option value="Servicio">Servicio</option>
+                <option value="Food">Tienda Food</option>
+                <option value="Otro">Otro</option>
+              </select>
+              <label for="tipoConsulta"><i class="fas fa-question-circle"></i> Tipo de
+                consulta</label>
+            </div>
+
+            <div class="form-floating mb-3">
+              <textarea class="form-control" id="mensaje" name="mensaje" placeholder="Escribe tu mensaje" rows="4"
+                required></textarea>
+              <label for="mensaje"><i class="fas fa-comment"></i> Mensaje</label>
+            </div>
+
+            <!-- BOTÓN -->
+            <button type="submit" class="btn-animated w-100">
+              Enviar mensaje
+            </button>
+
+            <!-- Configuración de FormSubmit -->
+            <input type="hidden" name="_next" value="https://sinucantour.github.io/beta1/gracias.html">
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde SinucanTOUR" />
+            <input type="hidden" name="_template" value="table">
+          </form>
+        </div>
+
+        <!-- Información rápida -->
+        <div class="info-rapida" data-aos="fade-left">
+          <h3>Información rápida</h3>
+          <p><i class="fas fa-phone-alt"></i> Teléfono: +57 3235882174</p>
+          <p>
+            <i class="fas fa-envelope"></i> Correo: javierdress02@gmail.com
+          </p>
+          <p><i class="fab fa-whatsapp"></i> WhatsApp: +57 3235882174</p>
+          <p>
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-tiktok"></i> Síguenos en redes
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ -->
+      <div class="faq-section" data-aos="fade-up">
+        <h3>Preguntas frecuentes</h3>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <i class="fas fa-question-circle"></i> ¿Cuánto dura un paseo
+            típico? <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            Los paseos varían de 30 minutos, 45 minutos o 1 hora según el plan
+            seleccionado. Puedes escoger uno o dos paseos diarios.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <i class="fas fa-question-circle"></i> ¿Puedo combinar planes de
+            paseos y baños? <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            Sí, nuestros planes son flexibles y puedes combinar servicios
+            según tu preferencia. Cada plan se adapta al tamaño y necesidades
+            de tu perro.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <i class="fas fa-question-circle"></i> ¿Cómo se realiza el pago?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            Aceptamos pagos semanales, quincenales o mensuales, y también
+            pagos en línea y transferencias bancarias.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <i class="fas fa-question-circle"></i> ¿Qué incluye el plan básico
+            de paseos? <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            Incluye paseos de media hora, 45 minutos o 1 hora, con opción de
+            uno o dos paseos diarios según tu preferencia.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <i class="fas fa-question-circle"></i> ¿Qué pasa si quiero cambiar
+            la hora de los paseos? <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            Puedes notificarlo con anticipación y ajustaremos el horario según
+            disponibilidad.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <i class="fas fa-question-circle"></i> ¿Ofrecen paseos a
+            domicilio? <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            Sí, nuestros paseadores pueden recoger y entregar a tu mascota en
+            la dirección indicada.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ================= Footer ================= -->
+  <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Logo / Nombre -->
+        <div class="col-md-4" data-aos="fade-up">
+          <h4>SinucanTOUR</h4>
+          <p>Paseos y cuidado profesional para tu perro</p>
+        </div>
+
+        <!-- Contacto -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <h5>Contacto</h5>
+          <p>Email: sinucan19@gmail.com</p>
+          <p>Tel: +57 3235882174</p>
+          <p>Montería, Colombia</p>
+        </div>
+
+        <!-- Redes Sociales -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <h5>Síguenos</h5>
+          <a href="#" class="social-icon me-3" target="_blank" rel="noopener noreferrer"><i class="bi bi-facebook"></i>
+            Facebook</a>
+          <a href="https://www.instagram.com/sinucantour?igsh=d21yZXg4ZmNwN2Nh" class="social-icon me-3" target="_blank"
+            rel="noopener noreferrer"><i class="bi bi-instagram"></i> Instagram</a>
+          <a href="https://wa.me/573235882174?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20SinucanTOUR"
+            target="_blank" rel="noopener noreferrer" class="social-icon">
+            <i class="bi bi-whatsapp"></i> WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <!-- Mapa -->
+        <div class="col-12" data-aos="fade-up" data-aos-delay="300">
+          <h5>Ubicación</h5>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.124563282212!2d-75.87904892431246!3d8.75838529416119!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef4079fa3f9d6e7%3A0x6c7f1e07e1b3f6c!2sMonter%C3%ADa%2C%20C%C3%B3rdoba%2C%20Colombia!5e0!3m2!1ses!2sco!4v1694500000000!5m2!1ses!2sco"
+            width="100%" height="250" style="border: 0" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+
+      <hr class="bg-white mt-4" />
+      <div class="text-center">
+        <p>&copy; 2025 SinucanTOUR. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Bootstrap JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ===== Swiper JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+  <!-- ===== AOS JS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- ===== Tu JS personalizado ===== -->
+  <script src="sinucan.js"></script>
+</body>
+
+</html>
